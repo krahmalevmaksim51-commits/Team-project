@@ -17,11 +17,13 @@ namespace = {"GRID_W": 7, "GRID_H": 7, "grid": [[0] * 7 for _ in range(7)]}
 exec(compile(ast.Module(body=[function], type_ignores=[]), str(SOURCE), "exec"), namespace)
 piece = types.SimpleNamespace(shape=[(0, 0)])
 
-print("Отладка can_place: граница поля и занятая клетка")
-print("Результат пустой клетки:", namespace["can_place"](piece, 3, 3))
+print("can_place debug: empty cell and occupied cell")
+print("Empty cell result:", namespace["can_place"](piece, 3, 3))
 namespace["grid"][3][3] = (255, 0, 0)
-print("Результат занятой клетки:", namespace["can_place"](piece, 3, 3))
+print("Occupied cell result:", namespace["can_place"](piece, 3, 3))
 
-commands = io.StringIO("b 65\nc\np gx\np gy\np nx\np ny\nc\n")
-debugger = pdb.Pdb(stdin=commands, stdout=io.StringIO())
+commands = io.StringIO("b 68\nc\np gx\np gy\np nx\np ny\nc\n")
+trace = io.StringIO()
+debugger = pdb.Pdb(stdin=commands, stdout=trace)
 debugger.runcall(namespace["can_place"], piece, 3, 3)
+print(trace.getvalue())

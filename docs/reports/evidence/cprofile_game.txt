@@ -1,0 +1,75 @@
+Sun Dec  6 15:14:13 2026    docs/reports/evidence/BlockBlast_game.profile
+
+
+
+         55376 function calls (55033 primitive calls) in 12.368 seconds
+
+
+
+   Ordered by: internal time
+
+   List reduced from 383 to 30 due to restriction <30>
+
+
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+
+        1    8.549    8.549    8.724    8.724 {built-in method pygame.base.init}
+
+    28/26    3.003    0.107    3.018    0.116 {built-in method _imp.create_dynamic}
+
+       30    0.418    0.014    0.418    0.014 {method 'tick' of 'pygame.time.Clock' objects}
+
+      182    0.061    0.000    0.061    0.000 {built-in method nt.stat}
+
+       23    0.044    0.002    0.044    0.002 {built-in method _io.open_code}
+
+     1740    0.022    0.000    0.022    0.000 {built-in method pygame.draw.rect}
+
+       30    0.020    0.001    0.020    0.001 {method 'render' of 'pygame.font.Font' objects}
+
+        2    0.019    0.010    0.019    0.010 sysfont.py:366(font_constructor)
+
+       24    0.017    0.001    0.017    0.001 {method 'read' of '_io.BufferedReader' objects}
+
+        1    0.016    0.016    0.016    0.016 {built-in method _io.open}
+
+       31    0.016    0.001    0.016    0.001 {method 'fill' of 'pygame.surface.Surface' objects}
+
+        1    0.013    0.013    0.029    0.029 {built-in method pygame.display.set_mode}
+
+        1    0.010    0.010    0.010    0.010 {built-in method pygame.base.quit}
+
+        1    0.009    0.009    0.009    0.009 {built-in method builtins.compile}
+
+      419    0.009    0.000    0.009    0.000 {built-in method winreg.EnumValue}
+
+     6032    0.008    0.000    0.013    0.000 sysfont.py:45(<genexpr>)
+
+       20    0.006    0.000    0.006    0.000 {built-in method marshal.loads}
+
+      412    0.006    0.000    0.010    0.000 <frozen importlib._bootstrap_external>:96(_path_join)
+
+      120    0.006    0.000    0.006    0.000 {method 'blit' of 'pygame.surface.Surface' objects}
+
+        1    0.006    0.006    9.346    9.346 python.py:1(<module>)
+
+        1    0.005    0.005    0.015    0.015 <frozen runpy>:250(_get_code_from_file)
+
+     1350    0.004    0.000    0.017    0.000 {method 'join' of 'str' objects}
+
+     6687    0.004    0.000    0.004    0.000 {method 'lower' of 'str' objects}
+
+       90    0.004    0.000    0.012    0.000 python.py:39(draw)
+
+      447    0.004    0.000    0.026    0.000 sysfont.py:95(_parse_font_entry_win)
+
+     1221    0.003    0.000    0.005    0.000 <frozen ntpath>:179(splitroot)
+
+        1    0.003    0.003    0.056    0.056 sysfont.py:55(initsysfonts_win32)
+
+        2    0.003    0.001    0.003    0.001 {built-in method nt.listdir}
+
+       22    0.003    0.000    0.003    0.000 {method '__exit__' of '_io._IOBase' objects}
+
+      104    0.003    0.000    0.075    0.001 <frozen importlib._bootstrap_external>:1597(find_spec)

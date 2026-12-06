@@ -1,0 +1,883 @@
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:1:14: E401 multiple imports on one line
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:10: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:21: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:28: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:32: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:13:35: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:10: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:21: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:28: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:32: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:14:35: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:10: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:21: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:28: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:32: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:15:35: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:10: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:21: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:28: E231 missing whitespace after ':'
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:32: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:16:35: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:15: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:20: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:23: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:27: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:30: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:33: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:35: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:45: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:49: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:52: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:57: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:61: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:64: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:67: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:71: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:76: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:80: E501 line too long (88 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:81: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:20:83: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:8: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:12: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:16: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:22: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:26: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:30: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:33: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:36: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:47: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:50: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:53: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:56: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:59: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:27:62: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:8: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:20: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:24: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:28: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:31: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:34: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:37: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:48: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:51: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:54: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:57: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:60: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:63: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:28:66: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:8: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:20: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:23: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:26: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:30: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:34: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:37: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:43: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:46: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:49: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:52: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:56: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:60: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:63: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:66: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:69: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:72: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:75: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:78: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:29:80: E501 line too long (82 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:8: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:20: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:23: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:26: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:30: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:34: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:37: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:43: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:46: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:49: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:52: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:56: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:60: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:63: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:66: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:69: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:72: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:75: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:78: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:30:80: E501 line too long (82 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:8: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:20: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:23: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:31:26: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:34:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:39:5: E301 expected 1 blank line, found 0
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:41:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:46:1: E305 expected 2 blank lines after class or function definition, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:51:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:53:35: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:53:57: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:54:71: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:56:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:58:13: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:58:19: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:58:25: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:58:31: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:58:37: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:59:16: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:59:19: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:61:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:62:10: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:62:12: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:62:14: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:62:16: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:62:18: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:63:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:63:59: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:65:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:66:10: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:67:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:67:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:67:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:68:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:68:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:68:30: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:68:44: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:68:52: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:69:24: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:69:27: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:72:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:74:17: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:77:31: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:77:34: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:77:38: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:80:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:80:16: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:80:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:81:80: E501 line too long (81 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:82:42: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:82:46: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:84:21: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:85:19: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:87:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:87:25: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:87:28: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:89:10: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:90:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:90:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:90:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:90:24: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:90:38: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:91:43: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:91:62: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:92:18: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:92:33: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:92:38: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:94:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:96:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:97:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:97:80: E501 line too long (82 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:98:30: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:98:47: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:98:59: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:98:71: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:98:80: E501 line too long (85 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:98:83: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:100:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:104:26: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:104:29: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:104:41: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:104:43: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:104:71: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:104:73: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:107:26: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:107:29: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:107:41: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:107:43: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:107:71: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:107:73: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:110:1: E302 expected 2 blank lines, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:111:16: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:111:23: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:111:29: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:111:43: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:112:9: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:112:45: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:112:53: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:112:80: E501 line too long (80 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:113:10: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:113:24: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:113:26: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:113:37: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:115:1: E305 expected 2 blank lines after class or function definition, found 1
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:118:18: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:118:31: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:118:46: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:120:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:120:59: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:121:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:121:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:122:22: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:124:29: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:124:50: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:124:54: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:124:57: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:125:48: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:125:52: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:125:62: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:126:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:128:23: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:128:26: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:128:32: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:128:36: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:128:39: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:128:53: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:50: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:53: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:57: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:80: E501 line too long (110 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:81: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:84: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:88: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:129:106: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:130:54: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:130:62: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:130:80: E501 line too long (112 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:130:90: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:130:108: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:131:25: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:133:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:134:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:134:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:135:27: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:135:30: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:135:50: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:135:53: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:135:61: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:139:17: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:139:28: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:139:38: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:139:45: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:140:36: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:140:62: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:140:67: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:140:80: E501 line too long (83 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:142:20: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:143:18: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:143:41: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:143:49: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:144:29: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:144:35: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:144:50: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:144:61: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:146:10: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:147:19: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:147:29: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:147:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:147:53: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:147:57: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:150:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:150:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:150:37: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:150:41: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:150:44: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:150:58: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:151:13: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:151:17: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:151:30: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:151:34: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:151:72: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:151:75: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:152:18: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:153:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:153:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:153:27: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:154:21: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:154:33: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:154:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:154:51: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:155:18: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:155:41: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:155:49: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:156:48: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:156:54: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:156:69: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:158:41: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:158:47: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:158:53: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:161:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:161:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:161:29: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:161:58: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:162:39: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:162:42: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:162:72: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:162:75: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:164:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:165:18: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:166:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:166:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:166:27: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:167:21: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:167:33: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:167:56: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:167:63: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:168:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:168:60: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:168:65: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:168:80: E501 line too long (81 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:171:10: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:171:12: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:171:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:172:11: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:172:14: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:172:24: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:172:34: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:172:40: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:173:10: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:173:31: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:173:37: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:174:20: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:174:24: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:174:28: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:175:22: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:175:43: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:176:13: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:177:16: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:177:19: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:180:19: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:181:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:182:17: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:182:22: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:182:45: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:182:63: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:184:74: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:185:27: E701 multiple statements on one line (colon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:185:38: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:186:25: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:188:23: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:190:21: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:191:31: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:192:7: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:192:45: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:192:47: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:192:52: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:192:56: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:193:19: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:193:43: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:16: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:34: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:37: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:54: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:71: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:73: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:75: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:80: E501 line too long (108 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:81: E702 multiple statements on one line (semicolon)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:102: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:196:105: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:197:12: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:197:39: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:197:41: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:197:46: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:197:50: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:198:24: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:198:49: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:199:12: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:199:32: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:199:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:199:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:200:32: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:200:37: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:200:40: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:200:44: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:200:48: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:201:12: E225 missing whitespace around operator
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:201:46: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:201:48: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:201:53: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:201:57: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:202:24: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:202:56: E231 missing whitespace after ','
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:202:80: E501 line too long (89 > 79 characters)
+
+C:\Users\krahm\.copilot\attachments\team-project\src\python.py:204:26: E702 multiple statements on one line (semicolon)
+
+85    E225 missing whitespace around operator
+
+279   E231 missing whitespace after ':'
+
+1     E301 expected 1 blank line, found 0
+
+11    E302 expected 2 blank lines, found 1
+
+2     E305 expected 2 blank lines after class or function definition, found 1
+
+1     E401 multiple imports on one line
+
+13    E501 line too long (88 > 79 characters)
+
+17    E701 multiple statements on one line (colon)
+
+23    E702 multiple statements on one line (semicolon)
+
+432
